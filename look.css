@@ -1,0 +1,62 @@
+/* 색은 여기 6개만 바꾸면 전체가 바뀝니다 */
+:root {
+  --bg: #eef6f5;
+  --card: #ffffff;
+  --text: #12302e;
+  --soft: #4d6967;
+  --main: #0e7c7b;
+  --line: #c8dedc;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  line-height: 1.7;
+}
+a { color: var(--main); }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--main); outline-offset: 2px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+.top {
+  position: sticky; top: 0; z-index: 5;
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px 24px;
+  padding: 14px 24px; background: var(--main);
+}
+.brand { color: #fff; font-weight: 800; text-decoration: none; font-size: 1.1rem; }
+.top nav { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+.top nav a { color: #e6f6f5; text-decoration: none; }
+.top nav a:hover, .top nav a[aria-current] { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+
+main { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+section { padding: 40px 0; }
+.banner { padding: 72px 0 40px; border-bottom: 1px solid var(--line); }
+h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 8px; line-height: 1.2; }
+.banner p { margin: 0; color: var(--soft); font-size: 1.1rem; }
+h2 { margin: 0 0 16px; font-size: 1.5rem; border-left: 5px solid var(--main); padding-left: 12px; }
+h3 { margin: 0 0 4px; font-size: 1.05rem; }
+
+.chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.chips li { background: var(--card); border: 1px solid var(--main); color: var(--main); font-weight: 600; padding: 6px 16px; border-radius: 6px; }
+
+.plist { padding-left: 1.4rem; margin: 0; }
+.plist li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.plist li::marker { color: var(--main); font-weight: 700; }
+.plist p { margin: 0; color: var(--soft); }
+.plain { padding-left: 1.2rem; }
+
+.demo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.box { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
+#todo-form { display: flex; gap: 8px; margin: 12px 0; }
+#todo-form input { flex: 1; min-width: 0; padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px; font: inherit; background: var(--bg); color: var(--text); }
+button { font: inherit; cursor: pointer; padding: 8px 14px; border: 0; border-radius: 6px; background: var(--main); color: #fff; }
+#todo-list { list-style: none; padding: 0; margin: 0 0 8px; }
+#todo-list li { display: flex; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+#todo-list li span { flex: 1; cursor: pointer; }
+#todo-list li.done span { text-decoration: line-through; color: var(--soft); }
+#todo-list li button { background: transparent; color: var(--soft); border: 1px solid var(--line); padding: 2px 10px; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { padding: 8px; border-bottom: 1px solid var(--line); text-align: left; }
+th { color: var(--soft); }
+
+.foot { text-align: center; padding: 28px; color: var(--soft); border-top: 1px solid var(--line); }
